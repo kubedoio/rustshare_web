@@ -1,0 +1,5 @@
+.DS_Store
+node_modules/
+.gemini/
+*.zip
+stitch_rustshare_file_sharing_platform/
